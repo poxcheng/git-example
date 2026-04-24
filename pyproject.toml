@@ -1,0 +1,22 @@
+[project]
+name = "tgagents"
+version = "0.1.0"
+description = "Per-task Claude agents, each with its own Telegram forum topic"
+requires-python = ">=3.11"
+dependencies = [
+    "claude-agent-sdk>=0.1.0",
+    "aiogram>=3.4",
+    "aiosqlite>=0.20",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+tgagents = "tgagents.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["tgagents*"]
